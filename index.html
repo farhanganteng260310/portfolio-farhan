@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio 3D</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .card-3d {
+      transform-style: preserve-3d;
+      transition: transform 0.5s ease;
+    }
+    .card-3d:hover {
+      transform: rotateY(10deg) rotateX(10deg) scale(1.02);
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-gray-900 to-black text-white font-sans">
+
+  <!-- Navbar -->
+  <nav class="fixed w-full bg-black/70 backdrop-blur-md z-50">
+    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center h-16">
+      <h1 class="text-2xl font-bold tracking-wide">MyPortfolio</h1>
+      <ul class="hidden md:flex space-x-8 text-lg">
+        <li><a href="#hero" class="hover:text-cyan-400">Home</a></li>
+        <li><a href="#about" class="hover:text-cyan-400">About</a></li>
+        <li><a href="#blog" class="hover:text-cyan-400">Blog</a></li>
+        <li><a href="#testimonials" class="hover:text-cyan-400">Testimonials</a></li>
+        <li><a href="#contact" class="hover:text-cyan-400">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero" class="h-screen flex items-center justify-center text-center px-6">
+    <div class="max-w-3xl">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-6 bg-gradient-to-r from-cyan-400 to-blue-600 bg-clip-text text-transparent">Hi, I'm Farhan</h1>
+      <p class="text-xl md:text-2xl mb-8 text-gray-300">Frontend Developer | Junior Programer | Blogger</p>
+      <a href="#about" class="px-6 py-3 bg-cyan-500 hover:bg-cyan-600 rounded-2xl shadow-lg shadow-cyan-500/50 transition">Explore More</a>
+    </div>
+  </section>
+
+  <!-- About Me -->
+  <section id="about" class="py-20 px-6 max-w-6xl mx-auto">
+    <h2 class="text-4xl font-bold text-center mb-12">About Me</h2>
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <img src="han4.png" alt="Profile" class="rounded-2xl shadow-xl card-3d" />
+      <div class="space-y-6">
+        <p class="text-lg text-gray-300">Saya seorang developer yang suka membuat tampilan website dengan gaya modern, interaktif, dan efek 3D. Passion saya ada di frontend development, desain UI/UX, dan blogging.</p>
+        <p class="text-lg text-gray-300 py-4">Skill utama: HTML, CSS, Tailwind, React, dan sedikit 3D Web dengan Three.js.</p>
+        <a href="#contact" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-xl">Hire Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog / Projects -->
+  <section id="blog" class="py-20 px-6 bg-gray-800/50">
+    <h2 class="text-4xl font-bold text-center mb-12">My Blog / Projects</h2>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="p-6 bg-gray-900 rounded-2xl shadow-lg card-3d">
+        <h3 class="text-2xl font-bold mb-4">Project 1</h3>
+        <p class="text-gray-400 mb-4">Website portfolio modern dengan efek 3D interaktif.</p>
+        <a href="#" class="text-cyan-400 hover:underline">Read More →</a>
+      </div>
+      <div class="p-6 bg-gray-900 rounded-2xl shadow-lg card-3d">
+        <h3 class="text-2xl font-bold mb-4">Blog 1</h3>
+        <p class="text-gray-400 mb-4">Tips menggunakan Tailwind CSS untuk desain cepat.</p>
+        <a href="#" class="text-cyan-400 hover:underline">Read More →</a>
+      </div>
+      <div class="p-6 bg-gray-900 rounded-2xl shadow-lg card-3d">
+        <h3 class="text-2xl font-bold mb-4">Project 2</h3>
+        <p class="text-gray-400 mb-4">Eksperimen dengan Three.js untuk UI berbasis 3D.</p>
+        <a href="#" class="text-cyan-400 hover:underline">Read More →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-20 px-6 max-w-6xl mx-auto">
+    <h2 class="text-4xl font-bold text-center mb-12">Testimonials</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="p-6 bg-gray-900 rounded-2xl shadow-xl card-3d">
+        <p class="text-gray-300 mb-4">"Aimar membuat website saya jadi super modern dengan animasi 3D. Recommended banget!"</p>
+        <h4 class="font-bold">— Client A</h4>
+      </div>
+      <div class="p-6 bg-gray-900 rounded-2xl shadow-xl card-3d">
+        <p class="text-gray-300 mb-4">"Kerja cepat, hasil memuaskan, dan punya ide kreatif dalam desain."</p>
+        <h4 class="font-bold">— Client B</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-6 bg-gray-800/50">
+    <h2 class="text-4xl font-bold text-center mb-12">Contact Me</h2>
+    <form class="max-w-3xl mx-auto space-y-6">
+      <input type="text" placeholder="Your Name" class="w-full p-4 rounded-xl bg-gray-900 text-white focus:outline-none" />
+      <input type="email" placeholder="Your Email" class="w-full p-4 rounded-xl bg-gray-900 text-white focus:outline-none" />
+      <textarea placeholder="Your Message" rows="5" class="w-full p-4 rounded-xl bg-gray-900 text-white focus:outline-none"></textarea>
+      <button type="submit" class="px-6 py-3 bg-cyan-500 hover:bg-cyan-600 rounded-xl w-full">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 text-center bg-black/80">
+    <p class="text-gray-400">© 2025 MyPortfolio. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
